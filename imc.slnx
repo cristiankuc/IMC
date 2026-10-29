@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="Imc.Console/Imc.Console.csproj" Id="09f9c796-f3fd-4cec-b644-07c3b2ff7e2f" />
   <Project Path="imc.maui/imc.maui.csproj" />
+  <Project Path="Imc.Models/Imc.Models.csproj" Id="762d8b64-0530-427f-9720-ae7c4cbe8a9c" />
 </Solution>

@@ -1,4 +1,4 @@
-﻿namespace imc.maui.Models
+﻿namespace imc.Console.Models
 {
     public static class CalculadoraImc
     {

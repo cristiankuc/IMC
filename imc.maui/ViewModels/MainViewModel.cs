@@ -1,6 +1,6 @@
 ﻿using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
-using imc.maui.Models;
+using imc.Console.Models;
 
 namespace imc.maui.ViewModels
 {
